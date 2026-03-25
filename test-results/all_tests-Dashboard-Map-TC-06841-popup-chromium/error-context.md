@@ -1,0 +1,184 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - complementary [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: 
+      - generic [ref=e5]: ระบบติดตามรถยนต์
+    - navigation [ref=e6]:
+      - link " แดชบอร์ด" [ref=e7] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=e8]: 
+        - generic [ref=e9]: แดชบอร์ด
+      - link " จัดการยานพาหนะ" [ref=e10] [cursor=pointer]:
+        - /url: vehicle-management.html
+        - generic [ref=e11]: 
+        - generic [ref=e12]: จัดการยานพาหนะ
+      - link " ประวัติการเดินทาง" [ref=e13] [cursor=pointer]:
+        - /url: trip-history.html
+        - generic [ref=e14]: 
+        - generic [ref=e15]: ประวัติการเดินทาง
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - heading "ภาพรวมระบบติดตามรถยนต์" [level=1] [ref=e18]
+      - generic [ref=e19]:
+        - button
+        - generic [ref=e20]:
+          - generic [ref=e21] [cursor=pointer]:
+            - img "User" [ref=e22]
+            - generic [ref=e23]: ผู้ดูแลระบบ
+          - button " ออกจากระบบ" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]: 
+            - text: ออกจากระบบ
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e30]: 
+          - generic [ref=e31]:
+            - paragraph [ref=e32]: รถทั้งหมดในระบบ
+            - paragraph [ref=e33]: 4 คัน
+        - generic [ref=e34]:
+          - generic [ref=e36]: 
+          - generic [ref=e37]:
+            - paragraph [ref=e38]: กำลังเคลื่อนที่
+            - paragraph [ref=e39]: 1 คัน
+        - generic [ref=e40]:
+          - generic [ref=e42]: 
+          - generic [ref=e43]:
+            - paragraph [ref=e44]: การแจ้งเตือน (ผิดกฎ)
+            - paragraph [ref=e45]: 2 คัน
+        - generic [ref=e46]:
+          - generic [ref=e48]: 
+          - generic [ref=e49]:
+            - paragraph [ref=e50]: ออฟไลน์ / ดับเครื่อง
+            - paragraph [ref=e51]: 1 คัน
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - heading " แผนที่ติดตามเรียลไทม์" [level=2] [ref=e54]:
+            - generic [ref=e55]: 
+            - text: แผนที่ติดตามเรียลไทม์
+          - generic [ref=e56]: Live
+        - generic [ref=e58]:
+          - generic:
+            - generic:
+              - button [ref=e59] [cursor=pointer]
+              - button [ref=e61] [cursor=pointer]
+              - button [ref=e63] [cursor=pointer]
+              - button [ref=e65] [cursor=pointer]
+          - generic:
+            - generic [ref=e67]:
+              - button "Zoom in" [ref=e68] [cursor=pointer]: +
+              - button "Zoom out" [ref=e69] [cursor=pointer]: −
+            - generic [ref=e70]:
+              - link "Leaflet" [ref=e71] [cursor=pointer]:
+                - /url: https://leafletjs.com
+                - img [ref=e72]
+                - text: Leaflet
+              - text: "| © OpenStreetMap contributors & CARTO"
+      - generic [ref=e76]:
+        - heading "สถานะยานพาหนะล่าสุด" [level=2] [ref=e78]
+        - table [ref=e80]:
+          - rowgroup [ref=e81]:
+            - row "ทะเบียนรถ พนักงานขับรถ จังหวัดปัจจุบัน ความเร็ว (km/h) สถานะเครื่องยนต์ การแจ้งเตือนพฤติกรรม จัดการ" [ref=e82]:
+              - columnheader "ทะเบียนรถ" [ref=e83]
+              - columnheader "พนักงานขับรถ" [ref=e84]
+              - columnheader "จังหวัดปัจจุบัน" [ref=e85]
+              - columnheader "ความเร็ว (km/h)" [ref=e86]
+              - columnheader "สถานะเครื่องยนต์" [ref=e87]
+              - columnheader "การแจ้งเตือนพฤติกรรม" [ref=e88]
+              - columnheader "จัดการ" [ref=e89]
+          - rowgroup [ref=e90]:
+            - row " กท 1234  นายสมชาย วงศ์สวัสดิ์  ไม่สามารถระบุได้ 60  ทำงาน  ปกติ " [ref=e91]:
+              - cell " กท 1234" [ref=e92]:
+                - generic [ref=e93]: 
+                - text: กท 1234
+              - cell " นายสมชาย วงศ์สวัสดิ์" [ref=e94]:
+                - generic [ref=e95]:
+                  - generic [ref=e97]: 
+                  - text: นายสมชาย วงศ์สวัสดิ์
+              - cell " ไม่สามารถระบุได้" [ref=e98]:
+                - generic [ref=e99]: 
+                - text: ไม่สามารถระบุได้
+              - cell "60" [ref=e100]
+              - cell " ทำงาน" [ref=e101]:
+                - generic [ref=e102]:
+                  - generic [ref=e103]: 
+                  - text: ทำงาน
+              - cell " ปกติ" [ref=e104]:
+                - generic [ref=e105]:
+                  - generic [ref=e106]: 
+                  - text: ปกติ
+              - cell "" [ref=e107]:
+                - button "" [ref=e108] [cursor=pointer]:
+                  - generic [ref=e109]: 
+            - row " 1กข 5678  นายประเสริฐ ใจดี  ไม่สามารถระบุได้ 85  ทำงาน  ความเร็วเกินกำหนด! " [ref=e110]:
+              - cell " 1กข 5678" [ref=e111]:
+                - generic [ref=e112]: 
+                - text: 1กข 5678
+              - cell " นายประเสริฐ ใจดี" [ref=e113]:
+                - generic [ref=e114]:
+                  - generic [ref=e116]: 
+                  - text: นายประเสริฐ ใจดี
+              - cell " ไม่สามารถระบุได้" [ref=e117]:
+                - generic [ref=e118]: 
+                - text: ไม่สามารถระบุได้
+              - cell "85" [ref=e119]
+              - cell " ทำงาน" [ref=e120]:
+                - generic [ref=e121]:
+                  - generic [ref=e122]: 
+                  - text: ทำงาน
+              - cell " ความเร็วเกินกำหนด!" [ref=e123]:
+                - generic [ref=e124]:
+                  - generic [ref=e125]: 
+                  - text: ความเร็วเกินกำหนด!
+              - cell "" [ref=e126]:
+                - button "" [ref=e127] [cursor=pointer]:
+                  - generic [ref=e128]: 
+            - row " นข 9876  นายวิชัย รักษาชล  ไม่สามารถระบุได้ 0  ทำงาน  จอดติดเครื่องทิ้งไว้! " [ref=e129]:
+              - cell " นข 9876" [ref=e130]:
+                - generic [ref=e131]: 
+                - text: นข 9876
+              - cell " นายวิชัย รักษาชล" [ref=e132]:
+                - generic [ref=e133]:
+                  - generic [ref=e135]: 
+                  - text: นายวิชัย รักษาชล
+              - cell " ไม่สามารถระบุได้" [ref=e136]:
+                - generic [ref=e137]: 
+                - text: ไม่สามารถระบุได้
+              - cell "0" [ref=e138]
+              - cell " ทำงาน" [ref=e139]:
+                - generic [ref=e140]:
+                  - generic [ref=e141]: 
+                  - text: ทำงาน
+              - cell " จอดติดเครื่องทิ้งไว้!" [ref=e142]:
+                - generic [ref=e143]:
+                  - generic [ref=e144]: 
+                  - text: จอดติดเครื่องทิ้งไว้!
+              - cell "" [ref=e145]:
+                - button "" [ref=e146] [cursor=pointer]:
+                  - generic [ref=e147]: 
+            - row " 80-4321  นายสุรชัย มั่นคง  ไม่สามารถระบุได้ 60  ดับเครื่อง  ปกติ (ออฟไลน์) " [ref=e148]:
+              - cell " 80-4321" [ref=e149]:
+                - generic [ref=e150]: 
+                - text: 80-4321
+              - cell " นายสุรชัย มั่นคง" [ref=e151]:
+                - generic [ref=e152]:
+                  - generic [ref=e154]: 
+                  - text: นายสุรชัย มั่นคง
+              - cell " ไม่สามารถระบุได้" [ref=e155]:
+                - generic [ref=e156]: 
+                - text: ไม่สามารถระบุได้
+              - cell "60" [ref=e157]
+              - cell " ดับเครื่อง" [ref=e158]:
+                - generic [ref=e159]:
+                  - generic [ref=e160]: 
+                  - text: ดับเครื่อง
+              - cell " ปกติ (ออฟไลน์)" [ref=e161]:
+                - generic [ref=e162]:
+                  - generic [ref=e163]: 
+                  - text: ปกติ (ออฟไลน์)
+              - cell "" [ref=e164]:
+                - button "" [ref=e165] [cursor=pointer]:
+                  - generic [ref=e166]: 
+```
